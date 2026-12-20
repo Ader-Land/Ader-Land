@@ -19,6 +19,8 @@
 
 | Project | What it is |
 |---|---|
+| [**Buzuliyet**](https://github.com/Ader-Land/Buzuliyet) | First-person survival and climate-awareness game in Unreal Engine 5.7 (C++). No enemies: the threats are cold, hunger and storms. In Turkish, with AI voice-over. [Download for Windows](https://github.com/Ader-Land/Buzuliyet/releases/latest). |
+| [**FlameBot VR Chess**](https://github.com/Ader-Land/FlameBot-VR-Chess) | Room-scale VR chess for Meta Quest 3 (Unreal Engine 5.7) with a custom chess engine and serverless LAN multiplayer. |
 | [**FlameBot**](https://github.com/Ader-Land/FlameBot) | Modern chess engine and desktop GUI. C++, Electron and UCI, with 6 themes, move history and a fast bot. |
 | [**FlameBotUE**](https://github.com/Ader-Land/FlameBotUE) | The FlameBot engine as an Unreal Engine 5 plugin, fully usable from Blueprints. |
 | [**Keepr**](https://github.com/Ader-Land/Keepr) | Android gallery cleaner: swipe photos and videos to keep or delete them. Works fully on-device, with undo, achievements and 6 languages. Expo / React Native, GPL-3.0. [Download the APK](https://github.com/Ader-Land/Keepr/releases/latest). |
@@ -26,8 +28,8 @@
 
 ## 🚧 Currently working on
 
-- A game project in Unreal Engine 5 (C++)
-- A VR chess game powered by FlameBot
+- [Buzuliyet](https://github.com/Ader-Land/Buzuliyet), a survival game in Unreal Engine 5 (C++)
+- [FlameBot VR Chess](https://github.com/Ader-Land/FlameBot-VR-Chess)
 - Mobile apps with Expo / React Native
 
 ## 📫 Get in touch
